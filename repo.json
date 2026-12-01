@@ -1,0 +1,49 @@
+{
+  "repo": "Gigabyte-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "Gigabyte Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Gigabyte Desktop AMD (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "gigabyte"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/Gigabyte/A520I AC",
+      "slug": "gigabyte-a520i-ac-rx6600-efi",
+      "title_en": "Gigabyte A520I AC",
+      "folder": "Gigabyte-A520I-AC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/Gigabyte/B450M",
+      "slug": "gigabyte-b450m-ds3h-v1-v2-efi",
+      "title_en": "Gigabyte B450M DS3H V1/V2",
+      "folder": "Gigabyte-B450M-DS3H-V1-V2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/Gigabyte/B850M GAMING X WIFI6E",
+      "slug": "gigabyte-b850m-gaming-x-wifi6e-efi",
+      "title_en": "Gigabyte B850M GAMING X WIFI6E",
+      "folder": "Gigabyte-B850M-GAMING-X-WIFI6E",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/Gigabyte/X570 AORUS PRO WIFI",
+      "slug": "gigabyte-x570-aorus-pro-wifi-efi",
+      "title_en": "Gigabyte X570 AORUS PRO WIFI",
+      "folder": "Gigabyte-X570-AORUS-PRO-WIFI",
+      "version": "1.0.8"
+    }
+  ]
+}
