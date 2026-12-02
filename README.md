@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Gigabyte A520I AC** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-A520I-AC-EFI.7z) · [Details](https://ocboot.com/gigabyte-a520i-ac-rx6600-efi/)
-- **Gigabyte B450M DS3H V1/V2** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-B450M-DS3H-V1-V2-EFI.7z) · [Details](https://ocboot.com/gigabyte-b450m-ds3h-v1-v2-efi/)
-- **Gigabyte B850M GAMING X WIFI6E** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-B850M-GAMING-X-WIFI6E-EFI.7z) · [Details](https://ocboot.com/gigabyte-b850m-gaming-x-wifi6e-efi/)
-- **Gigabyte X570 AORUS PRO WIFI** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-X570-AORUS-PRO-WIFI-EFI.7z) · [Details](https://ocboot.com/gigabyte-x570-aorus-pro-wifi-efi/)
+- **Gigabyte A520I AC** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-A520I-AC-EFI.7z) · [Details](https://ocboot.com/gigabyte-a520i-ac-rx6600-hackintosh-efi/)
+- **Gigabyte B450M DS3H V1/V2** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-B450M-DS3H-V1-V2-EFI.7z) · [Details](https://ocboot.com/gigabyte-b450m-ds3h-v1-v2-hackintosh-efi/)
+- **Gigabyte B850M GAMING X WIFI6E** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-B850M-GAMING-X-WIFI6E-EFI.7z) · [Details](https://ocboot.com/gigabyte-b850m-gaming-x-wifi6e-hackintosh-efi/)
+- **Gigabyte X570 AORUS PRO WIFI** — [EFI Download](https://github.com/ocboot/Gigabyte-Desktop-AMD-Hackintosh-EFI/releases/download/latest/Gigabyte-X570-AORUS-PRO-WIFI-EFI.7z) · [Details](https://ocboot.com/gigabyte-x570-aorus-pro-wifi-hackintosh-efi/)
 
 ## Installation Guide
 
